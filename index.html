@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUXORA HOTEL | Luxury Stay in Aden</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                LUXORA
+                <span>HOTEL</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="admin.html">Admin Login</a></li>
+            </ul>
+
+            <a href="#booking" class="book-btn">
+                Book Now
+            </a>
+
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="subtitle">
+                Welcome to a World of Luxury
+            </p>
+
+            <h1>
+                Discover an Exceptional
+                <br>
+                Stay Experience in Aden
+            </h1>
+
+            <p class="description">
+                LUXORA HOTEL offers comfort, luxury, and
+                exceptional hospitality in every detail of your stay.
+            </p>
+
+            <a href="#booking" class="main-btn">
+                Book Your Stay
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="booking" id="booking">
+
+        <h2>Book Your Stay</h2>
+
+        <form id="bookingForm">
+
+            <div>
+                <label for="customerName">Full Name</label>
+                <input type="text" id="customerName"
+                       placeholder="Enter your full name" required>
+            </div>
+
+            <div>
+                <label for="customerPhone">Phone Number</label>
+                <input type="tel" id="customerPhone"
+                       placeholder="Enter your phone number" required>
+            </div>
+
+            <div>
+                <label for="checkin">Check-in Date</label>
+                <input type="date" id="checkin" required>
+            </div>
+
+            <div>
+                <label for="checkout">Check-out Date</label>
+                <input type="date" id="checkout" required>
+            </div>
+
+            <div>
+                <label for="guests">Number of Guests</label>
+                <select id="guests" required>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+            </div>
+
+            <div class="booking-submit">
+                <button type="submit">Book Now</button>
+            </div>
+
+        </form>
+
+        <p id="bookingMessage"></p>
+
+    </section>
+
+    <section class="rooms" id="rooms">
+
+        <h2>Our Rooms & Suites</h2>
+
+        <p>Choose the stay that matches your style</p>
+
+        <div class="room-container">
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
+                     alt="Deluxe Room">
+
+                <h3>Deluxe Room</h3>
+                <p>An elegant room equipped with all modern comforts.</p>
+                <strong>$120 / Night</strong>
+            </div>
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900"
+                     alt="Executive Suite">
+
+                <h3>Executive Suite</h3>
+                <p>Spacious accommodation and an exceptional stay.</p>
+                <strong>$190 / Night</strong>
+            </div>
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900"
+                     alt="Royal Suite">
+
+                <h3>Royal Suite</h3>
+                <p>Luxury and privacy in an extraordinary atmosphere.</p>
+                <strong>$290 / Night</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="services" id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Fine Dining</h3>
+                <p>Delicious dishes and an elegant dining experience.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Swimming Pool</h3>
+                <p>Enjoy moments of comfort and relaxation.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Room Service</h3>
+                <p>Exceptional service available around the clock.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Spa & Wellness</h3>
+                <p>A peaceful space to relax and recharge.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>About Us</h2>
+
+        <p>
+            LUXORA HOTEL is a luxury hotel concept in Aden,
+            designed to provide an exceptional stay combining
+            comfort, elegance, and outstanding hospitality.
+        </p>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Aden - Yemen</p>
+
+        <p>Email: info@luxorahotel.com</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 LUXORA HOTEL - All Rights Reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

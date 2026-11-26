@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXORA HOTEL - الإدارة</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background: #111;
+            color: white;
+        }
+
+        header {
+            background: #080808;
+            padding: 22px;
+            text-align: center;
+            color: #c9a45c;
+            border-bottom: 1px solid #c9a45c;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1100px;
+            margin: 35px auto;
+        }
+
+        .panel {
+            background: #1d1d1d;
+            border: 1px solid #c9a45c;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        input, button, select, textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 9px 0;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        input, select, textarea {
+            background: #292929;
+            color: white;
+            border: 1px solid #555;
+        }
+
+        button {
+            background: #c9a45c;
+            color: #111;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e2c078;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .booking {
+            background: #292929;
+            border-right: 4px solid #c9a45c;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 6px;
+            overflow-wrap: anywhere;
+        }
+
+        .booking p {
+            line-height: 1.8;
+        }
+
+        .logout {
+            max-width: 160px;
+        }
+
+        #message, #roomMessage {
+            color: #e2c078;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>LUXORA HOTEL</h1>
+    <p>لوحة تحكم إدارة الفندق</p>
+</header>
+
+<div class="container">
+
+    <section id="loginPanel" class="panel">
+        <h2>تسجيل دخول الإدارة</h2>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="البريد الإلكتروني"
+            autocomplete="username"
+        >
+
+        <input
+            type="password"
+            id="password"
+            placeholder="كلمة المرور"
+            autocomplete="current-password"
+        >
+
+        <button id="loginButton">تسجيل الدخول</button>
+
+        <p id="message"></p>
+    </section>
+
+    <section id="dashboard" class="hidden">
+
+        <div class="panel">
+            <h2>مرحباً بك في إدارة الفندق</h2>
+            <p>يمكنك من هنا متابعة حجوزات الزبائن وإدارة الغرف.</p>
+
+            <button class="logout" id="logoutButton">
+                تسجيل الخروج
+            </button>
+        </div>
+
+        <div class="panel">
+            <h2>حجوزات الزبائن</h2>
+            <button id="refreshButton">تحديث الحجوزات</button>
+            <div id="bookingsList">جارٍ تحميل الحجوزات...</div>
+        </div>
+
+        <div class="panel">
+            <h2>إدارة غرف الفندق</h2>
+
+            <h3>إضافة غرفة جديدة</h3>
+
+            <input
+                type="text"
+                id="roomName"
+                placeholder="اسم الغرفة"
+            >
+
+            <label for="roomType">نوع الغرفة</label>
+            <select id="roomType">
+                <option value="family">غرفة عائلية</option>
+                <option value="apartment">شقة فندقية</option>
+                <option value="bridal">غرفة عرسان</option>
+                <option value="youth">غرفة شبابية</option>
+                <option value="shared">غرفة اجتماعية مشتركة</option>
+                <option value="business">غرفة رجال أعمال</option>
+                <option value="luxury">غرفة فاخرة VIP</option>
+                <option value="single">غرفة فردية</option>
+            </select>
+
+            <label for="bedCount">عدد الأسرّة</label>
+            <input
+                type="number"
+                id="bedCount"
+                min="1"
+                value="1"
+            >
+
+            <label for="capacity">عدد الأشخاص المسموح بهم</label>
+            <input
+                type="number"
+                id="capacity"
+                min="1"
+                value="1"
+            >
+
+            <input
+                type="number"
+                id="roomPrice"
+                placeholder="سعر الليلة"
+            >
+
+            <textarea
+                id="roomDescription"
+                placeholder="وصف الغرفة"
+                rows="4"
+            ></textarea>
+
+            <label for="roomImage">صورة الغرفة</label>
+            <input
+                type="file"
+                id="roomImage"
+                accept="image/*"
+            >
+
+            <button id="addRoomButton">إضافة الغرفة</button>
+
+            <p id="roomMessage"></p>
+
+            <hr>
+
+            <h3>الغرف الموجودة</h3>
+            <div id="roomsList">جارٍ تحميل الغرف...</div>
+        </div>
+
+    </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>

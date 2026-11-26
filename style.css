@@ -1,0 +1,364 @@
+
+
+/* LUXORA HOTEL - Luxury Design */
+
+:root {
+    --gold: #c9a45c;
+    --black: #171715;
+    --cream: #f7f4ee;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: var(--cream);
+    color: var(--black);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background: var(--black);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    display: block;
+    color: white;
+    font-size: 11px;
+    text-align: center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.book-btn,
+.main-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    padding: 12px 25px;
+    border-radius: 3px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.book-btn:hover,
+.main-btn:hover {
+    background: transparent;
+    color: var(--gold);
+    outline: 1px solid var(--gold);
+}
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    color: white;
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.55)),
+        url("https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1800")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #eee;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+section:not(.hero) {
+    padding: 80px 5%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--gold);
+    margin: 12px auto;
+}
+
+.booking {
+    width: 90%;
+    max-width: 1100px;
+    margin: -45px auto 0;
+    position: relative;
+    background: white;
+    padding: 35px !important;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 10px 35px #0002;
+}
+
+#bookingForm {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+#bookingForm label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#bookingForm input,
+#bookingForm select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    background: #fafafa;
+}
+
+#bookingForm button {
+    background: var(--gold);
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#bookingMessage {
+    text-align: center;
+    margin-top: 15px;
+    color: #38734a;
+}
+
+.rooms {
+    background: white;
+    text-align: center;
+}
+
+.room-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.room-card {
+    background: white;
+    box-shadow: 0 8px 25px #0001;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.room-card:hover {
+    transform: translateY(-8px);
+}
+
+.room-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.room-card h3 {
+    margin: 15px;
+}
+
+.room-card p {
+    padding: 0 15px;
+    color: #777;
+}
+
+.room-card strong {
+    display: block;
+    padding: 15px;
+    color: #a27b34;
+    font-size: 19px;
+}
+
+.services {
+    background: #eeeae1;
+}
+
+.service-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    padding: 30px 20px;
+    background: white;
+    text-align: center;
+    border-bottom: 3px solid var(--gold);
+}
+
+.service-card h3 {
+    margin-bottom: 10px;
+}
+
+.about {
+    background: var(--black);
+    color: white;
+    text-align: center;
+}
+
+.about h2 {
+    color: var(--gold);
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #ddd;
+}
+
+.contact {
+    background: white;
+    text-align: center;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+@media(max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #bookingForm {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .hero {
+        min-height: 520px;
+        padding: 40px 25px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    #bookingForm,
+    .room-container,
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .booking {
+        padding: 22px !important;
+    }
+}
+
+#bookingForm button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    background: #c9a45c;
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#bookingForm button:hover {
+    background: #e2c078;
+    transform: translateY(-2px);
+}
+
+#bookingMessage {
+    margin-top: 15px;
+    color: #c9a45c;
+    font-weight: bold;
+}

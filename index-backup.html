@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUXORA HOTEL | فندق لوكسورا</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- القائمة الرئيسية -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                LUXORA
+                <span>HOTEL</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#rooms">الغرف</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+
+            <a href="#booking" class="book-btn">
+                احجز الآن
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- الواجهة الرئيسية -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="subtitle">
+                مرحباً بك في عالم الفخامة
+            </p>
+
+            <h1>
+                اكتشف تجربة إقامة
+                <br>
+                استثنائية في عدن
+            </h1>
+
+            <p class="description">
+                LUXORA HOTEL يقدم لك الراحة والفخامة
+                والضيافة الراقية في كل تفاصيل إقامتك.
+            </p>
+
+            <a href="#booking" class="main-btn">
+                احجز إقامتك الآن
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- قسم الحجز -->
+    <section class="booking" id="booking">
+
+        <h2>احجز إقامتك</h2>
+
+        <form id="bookingForm">
+
+            <div>
+                <label>تاريخ الوصول</label>
+                <input type="date" id="checkin" required>
+            </div>
+
+            <div>
+                <label>تاريخ المغادرة</label>
+                <input type="date" id="checkout" required>
+            </div>
+
+            <div>
+                <label>عدد الضيوف</label>
+                <select id="guests">
+                    <option value="1">شخص واحد</option>
+                    <option value="2">شخصان</option>
+                    <option value="3">3 أشخاص</option>
+                    <option value="4">4 أشخاص</option>
+                </select>
+            </div>
+
+            <button type="submit">بحث عن غرفة</button>
+
+        </form>
+
+        <p id="bookingMessage"></p>
+
+    </section>
+
+    <!-- الغرف -->
+    <section class="rooms" id="rooms">
+
+        <h2>غرفنا وأجنحتنا</h2>
+
+        <p>اختر الإقامة التي تناسب ذوقك</p>
+
+        <div class="room-container">
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
+                     alt="غرفة ديلوكس">
+
+                <h3>غرفة ديلوكس</h3>
+                <p>غرفة أنيقة مجهزة بجميع وسائل الراحة.</p>
+                <strong>120$ لليلة</strong>
+            </div>
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900"
+                     alt="جناح تنفيذي">
+
+                <h3>الجناح التنفيذي</h3>
+                <p>مساحة واسعة وتجربة إقامة مميزة.</p>
+                <strong>190$ لليلة</strong>
+            </div>
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900"
+                     alt="الجناح الملكي">
+
+                <h3>الجناح الملكي</h3>
+                <p>فخامة وخصوصية في أجواء استثنائية.</p>
+                <strong>290$ لليلة</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- الخدمات -->
+    <section class="services" id="services">
+
+        <h2>خدماتنا</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>مطعم فاخر</h3>
+                <p>أشهى الأطباق وتجربة طعام راقية.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>مسبح</h3>
+                <p>استمتع بأوقات من الراحة والاسترخاء.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>خدمة الغرف</h3>
+                <p>خدمة مميزة على مدار الساعة.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>سبا وعافية</h3>
+                <p>مساحة للاسترخاء وتجديد النشاط.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- من نحن -->
+    <section class="about" id="about">
+
+        <h2>من نحن</h2>
+
+        <p>
+            LUXORA HOTEL هو مفهوم فندقي فاخر في مدينة عدن،
+            يهدف إلى تقديم تجربة إقامة تجمع بين الراحة
+            والأناقة والضيافة المميزة.
+        </p>
+
+    </section>
+
+    <!-- التواصل -->
+    <section class="contact" id="contact">
+
+        <h2>تواصل معنا</h2>
+
+        <p>عدن - اليمن</p>
+
+        <p>Email: info@luxorahotel.com</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 LUXORA HOTEL - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

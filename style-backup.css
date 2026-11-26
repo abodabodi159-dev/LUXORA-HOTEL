@@ -1,0 +1,291 @@
+
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    line-height: 1.8;
+}
+
+/* الألوان الذهبية */
+:root {
+    --gold: #d4af37;
+    --black: #111;
+}
+
+/* القائمة */
+header {
+    background: #080808;
+    border-bottom: 1px solid #9b792b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    text-align: center;
+    letter-spacing: 6px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.book-btn,
+.main-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #111;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* الواجهة الرئيسية */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.75)),
+        url("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.subtitle {
+    color: var(--gold);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+/* الأقسام العامة */
+section:not(.hero) {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: var(--gold);
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* الحجز */
+.booking {
+    background: #1c1c1c;
+}
+
+#bookingForm {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+#bookingForm div {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    gap: 8px;
+}
+
+input,
+select {
+    padding: 13px;
+    min-width: 190px;
+    background: #292929;
+    color: white;
+    border: 1px solid #777;
+    border-radius: 4px;
+}
+
+#bookingForm button {
+    background: var(--gold);
+    color: #111;
+    border: none;
+    padding: 14px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+#bookingMessage {
+    color: var(--gold);
+    margin-top: 20px;
+}
+
+/* الغرف */
+.rooms > p {
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.room-container,
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.room-card,
+.service-card {
+    background: #1c1c1c;
+    border: 1px solid #393020;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.room-card:hover,
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.room-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.room-card h3,
+.service-card h3 {
+    color: var(--gold);
+    margin: 15px 10px;
+}
+
+.room-card p,
+.service-card p {
+    color: #ccc;
+    padding: 0 15px 15px;
+}
+
+.room-card strong {
+    display: block;
+    color: var(--gold);
+    padding-bottom: 20px;
+}
+
+/* الخدمات */
+.services {
+    background: #191919;
+}
+
+.service-container {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.service-card {
+    padding: 25px 10px;
+}
+
+/* من نحن والتواصل */
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #ddd;
+    font-size: 18px;
+}
+
+.contact {
+    background: #1c1c1c;
+}
+
+.contact p {
+    margin: 10px;
+    color: #ddd;
+}
+
+/* أسفل الموقع */
+footer {
+    background: #080808;
+    border-top: 1px solid #806626;
+    text-align: center;
+    padding: 25px;
+    color: #bbb;
+}
+
+/* الهواتف والأجهزة الصغيرة */
+@media (max-width: 850px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .room-container,
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+}
